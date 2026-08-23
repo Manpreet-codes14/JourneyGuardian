@@ -6,7 +6,7 @@ nav {
 background: linear-gradient(90deg, #0B132B, #1C4E80);
   color: white;
 
-  padding: 22px 60px;
+  padding: 2px 50px;
 }
 
 ul {
@@ -19,7 +19,7 @@ ul {
 }
 h2 {
     color: white;
-    font-size:35px;
+    font-size:80px;
     font-weight:800;
 }
 
@@ -63,6 +63,6 @@ h2 {
     font-weight: 700;
 }
 .logo img{
-    width: 42px;
-    height: 42px;
+    width: 110px;
+    height: 88px;
 }
